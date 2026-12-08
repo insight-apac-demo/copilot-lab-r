@@ -5,8 +5,18 @@ In this lab, we will use GitHub Copilot to assist us in performing a variety of 
 
 ## Prerequisites
 - Basic knowledge of R programming
+- [R](https://cloud.r-project.org/) installed
 - Visual Studio Code installed
 - GitHub Copilot extension installed in Visual Studio Code
+- [R extension](https://marketplace.visualstudio.com/items?itemName=REditorSupport.r) installed in Visual Studio Code
+- The R packages the tasks commonly use. Install them by running this in an R console (works on any OS):
+
+  ```r
+  install.packages(c("dplyr", "ggplot2", "httr", "jsonlite"))
+  ```
+
+> [!TIP]
+> Run your scripts from VS Code with **R: Run Source** (the run button at the top right of an `.R` file, or `Ctrl+Shift+S` / `Cmd+Shift+S`). This runs the file in an interactive R terminal, which tasks 4 and 5 need because `readline()` only waits for input in an interactive session. On Windows, `Rscript` usually isn't on the PATH, so running `Rscript file.R` from a terminal may also fail.
 
 ## Lab Tasks
 For each of the tasks in this section use either inline completions (ghost text), Copilot Chat or the Copilot in-line popup (CTRL + I on Windows or Command + I on macOS) to generate the code. 
