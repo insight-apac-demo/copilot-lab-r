@@ -15,6 +15,12 @@ In this lab, we will use GitHub Copilot to assist us in performing a variety of 
   install.packages(c("dplyr", "ggplot2", "httr", "jsonlite"))
   ```
 
+  On Linux, R builds packages from source, and `httr` needs these system libraries first (Debian/Ubuntu):
+
+  ```bash
+  sudo apt install libcurl4-openssl-dev libssl-dev
+  ```
+
 > [!TIP]
 > Run your scripts from VS Code with **R: Run Source** (the run button at the top right of an `.R` file, or `Ctrl+Shift+S` / `Cmd+Shift+S`). This runs the file in an interactive R terminal, which tasks 4 and 5 need because `readline()` only waits for input in an interactive session. On Windows, `Rscript` usually isn't on the PATH, so running `Rscript file.R` from a terminal may also fail.
 
